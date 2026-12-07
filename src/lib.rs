@@ -88,6 +88,36 @@ impl Plan {
     }
 }
 
+impl Plan {
+    /// Iterate over step descriptions in order.
+    pub fn steps(&self) -> impl Iterator<Item = &str> {
+        self.steps.iter().map(String::as_str)
+    }
+
+    /// Persist the plan as one step per line.
+    pub fn save_to(&self, path: &std::path::Path) -> std::io::Result<()> {
+        use std::io::Write;
+        let mut f = std::fs::File::create(path)?;
+        for step in self.steps() {
+            writeln!(f, "{step}")?;
+        }
+        Ok(())
+    }
+
+    /// Load a plan written by [`Self::save_to`]; blank lines are skipped.
+    pub fn load_from(path: &std::path::Path) -> std::io::Result<Self> {
+        let text = std::fs::read_to_string(path)?;
+        let mut plan = Self::new();
+        for line in text.lines() {
+            let line = line.trim_end();
+            if !line.trim().is_empty() {
+                let _ = plan.add_step(line);
+            }
+        }
+        Ok(plan)
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
