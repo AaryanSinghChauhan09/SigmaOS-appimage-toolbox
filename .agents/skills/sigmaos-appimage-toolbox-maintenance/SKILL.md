@@ -1,6 +1,6 @@
 ---
 name: sigmaos-appimage-toolbox-maintenance
-description: Maintain SigmaOS-appimage-toolbox (system): GitHub description is a placeholder; component scope remains unclassified.
+description: "Maintain SigmaOS-appimage-toolbox (system): GitHub description is a placeholder; component scope remains unclassified."
 ---
 
 # SigmaOS-appimage-toolbox Maintenance & Parity Skill
