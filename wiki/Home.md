@@ -1,6 +1,6 @@
 # SigmaOS-appimage-toolbox
 
-GitHub description is a placeholder; component scope remains unclassified.
+AppImage toolbox CLI for SigmaOS — create, inspect, and extract AppImage bundles.
 
 ## Overview
 
