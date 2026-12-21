@@ -4,7 +4,7 @@ AppImage toolbox CLI for SigmaOS — create, inspect, and extract AppImage bundl
 
 ## Overview
 
-`SigmaOS-appimage-toolbox` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-appimage-toolbox` — Ordered execution plan: validated steps executed fail-fast, first error aborts. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
