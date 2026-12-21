@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** AppImage toolbox CLI for SigmaOS — create, inspect, and extract AppImage bundles.
+- **Description:** Ordered execution plan: validated steps executed fail-fast, first error aborts
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-appimage-toolbox` · Version `0.1.0` · Kind `image_graphics` · Category `Graphics`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

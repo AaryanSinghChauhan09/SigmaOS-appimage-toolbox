@@ -3,7 +3,7 @@ name = "SigmaOS-appimage-toolbox"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "appimage toolbox — SigmaOS component"
+description = "Ordered execution plan: validated steps executed fail-fast, first error aborts"
 upstream = []
 
 [contract]
