@@ -3,7 +3,7 @@ name = "SigmaOS-appimage-toolbox"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "appimage toolbox — SigmaOS component"
 upstream = []
 
 [contract]

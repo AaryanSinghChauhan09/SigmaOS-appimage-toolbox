@@ -1,6 +1,6 @@
 # SigmaOS-appimage-toolbox
 
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** appimage toolbox — SigmaOS component
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~366 non-empty LOC
 - **Tests:** `tests/` present
