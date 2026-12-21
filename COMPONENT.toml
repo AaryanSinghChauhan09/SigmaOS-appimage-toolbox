@@ -7,7 +7,7 @@ description = "Ordered execution plan: validated steps executed fail-fast, first
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-appimage-toolbox"]
 depends_on = []
 
 [maturity]
