@@ -1,6 +1,6 @@
 # SigmaOS-appimage-toolbox Component Wiki
 
-GitHub description is a placeholder; component scope remains unclassified
+Ordered execution plan: validated steps executed fail-fast, first error aborts
 
 ## Component contract
 
