@@ -7,11 +7,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-appimage-toolbox
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** appimage toolbox — SigmaOS component
 - **Implementation:** Rust — 3 source file(s), ~376 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs(readme): regenerate — Quick start + What's next sections (2026-12-21)
+- **Last commit:** docs(skill): fill maintenance status fields from STATUS.md (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
