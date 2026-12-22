@@ -4,7 +4,7 @@ Ordered execution plan: validated steps executed fail-fast, first error aborts
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-appimage-toolbox`
 - **Maturity:** Implemented
 - **Language:** rust
 
