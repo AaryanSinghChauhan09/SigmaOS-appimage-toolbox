@@ -1,6 +1,6 @@
 # SigmaOS-appimage-toolbox
 
-- **Description:** appimage toolbox — SigmaOS component
+- **Description:** Ordered execution plan: validated steps executed fail-fast, first error aborts
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~366 non-empty LOC
 - **Tests:** `tests/` present
